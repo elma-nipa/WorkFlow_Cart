@@ -17,7 +17,7 @@ const Section = () => {
   const total = cart.reduce((sum, item) => sum + item.price, 0);
 
   return (
-    <div className="bg-white px-[200px] py-16">
+    <div className="bg-white px-50 py-16">
       <div className="flex flex-col items-center">
         <h2 className="text-6xl font-bold text-gray-900">
           Premium Digital Tools
