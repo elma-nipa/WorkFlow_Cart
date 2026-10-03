@@ -1,16 +1,19 @@
 import products from "../products.json";
 import Cards from "./Card";
 import { useState } from "react";
+import { toast } from "react-toastify";
 
 const Section = () => {
   const [showCart, setShowCart] = useState(false);
   const [cart, setCart] = useState([]);
 
   const handleBuy = (product) => {
+    toast("The Item is added");
     setCart([...cart, product]);
   };
 
   const handleRemove = (id) => {
+    toast("The item is removed");
     setCart(cart.filter((item) => item.id !== id));
   };
 
