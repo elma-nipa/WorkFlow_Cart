@@ -11,4 +11,8 @@ Technologies:
 5.React Icons
 6.React Toastify
 
+Features:
 
+1.Can view products as a card
+2.Can add and remove products from Cart
+3.get instant message when an item is add or remove
