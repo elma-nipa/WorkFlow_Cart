@@ -26,7 +26,10 @@ const Section = () => {
     toast.success("Order placed successfully!");
   };
 
-  const total = cart.reduce((sum, item) => sum + item.price, 0);
+  let total = 0;
+  for (const item of cart) {
+    total = total + item.price;
+  }
 
   return (
     <div className="bg-white px-50 py-16">
