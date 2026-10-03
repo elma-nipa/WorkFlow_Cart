@@ -17,6 +17,15 @@ const Section = () => {
     setCart(cart.filter((item) => item.id !== id));
   };
 
+  const handleCheckout = () => {
+    if (cart.length === 0) {
+      toast.error("Your cart is empty");
+      return;
+    }
+    setCart([]);
+    toast.success("Order placed successfully!");
+  };
+
   const total = cart.reduce((sum, item) => sum + item.price, 0);
 
   return (
@@ -51,7 +60,7 @@ const Section = () => {
           </button>
         </div>
 
-       {showCart ? (
+        {showCart ? (
           <div className="mt-8 w-full rounded-2xl border border-gray-200 p-8">
             <h3 className="mb-5 text-2xl font-semibold">Your Cart</h3>
 
@@ -86,7 +95,7 @@ const Section = () => {
             </div>
 
             <button
-              onClick={() => setCart([])}
+              onClick={handleCheckout}
               className="w-full rounded-full bg-violet-600 py-3 text-white hover:bg-violet-700"
             >
               Proceed To Checkout
